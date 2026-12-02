@@ -20,7 +20,7 @@ DigiWebscape open-source tooling is distributed across four standalone public re
 
 ### ⚡ Cookieless Telemetry Quickstart (`insights.js`)
 
-Add high-velocity, privacy-first web telemetry to any static or dynamic website with a single line of HTML. No cookies, no localStorage writes, and no consent banner required for pure audience measurement:
+Add high-velocity, privacy-first web telemetry to any static or dynamic website with a single line of HTML. No cookies, no localStorage writes, Zero tracking cookies and zero persistent browser storage; engineered for stateless audience measurement with optional consent-gating support.:
 
 ```html
 <!-- Canonical 1-Line Cookieless Telemetry -->
