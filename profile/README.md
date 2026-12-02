@@ -12,7 +12,7 @@ DigiWebscape open-source tooling is distributed across five standalone public re
 
 - **[@digiwebscape/mcp](https://github.com/DigiWebscape/mcp)**: Official Model Context Protocol (MCP) server exposing 7 diagnostic tools for Claude Desktop, Cursor, Windsurf, and custom autonomous swarms.
 - **[@digiwebscape/sdk](https://github.com/DigiWebscape/sdk)**: Isomorphic TypeScript / Node.js client for API interactions and programmatic auditing.
-- **[digiwebscape-python](https://github.com/DigiWebscape/python-sdk)**: Official Python SDK on PyPI for machine learning and automated benchmarking pipelines.
+- **[digiwebscape](https://github.com/DigiWebscape/python-sdk)**: Official Python SDK on PyPI for machine learning and automated benchmarking pipelines.
 - **[agent-transaction-protocol](https://github.com/DigiWebscape/atp)**: Open specification for Agent Transaction Protocol (ATP/1.0) machine checkout endpoints.
 - **[@digiwebscape/beacon](https://github.com/DigiWebscape/insights-beacon)**: Lightweight JavaScript client and framework wrappers (React, Vue, Svelte) for cookieless edge telemetry.
 
