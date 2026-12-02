@@ -8,7 +8,7 @@ DigiWebscape provides developer SDKs, autonomous agent interfaces (MCP), open co
 
 ### 🛠️ Official Repositories & Specifications
 
-DigiWebscape open-source tooling is distributed across four standalone public repositories:
+DigiWebscape open-source tooling is distributed across five standalone public repositories:
 
 - **[@digiwebscape/mcp](https://github.com/DigiWebscape/mcp)**: Official Model Context Protocol (MCP) server exposing 7 diagnostic tools for Claude Desktop, Cursor, Windsurf, and custom autonomous swarms.
 - **[@digiwebscape/sdk](https://github.com/DigiWebscape/sdk)**: Isomorphic TypeScript / Node.js client for API interactions and programmatic auditing.
@@ -41,7 +41,7 @@ window.dwsInsights && window.dwsInsights.track('signup_completed', { plan: 'pro'
 ### 🔒 Security & Privacy Architecture
 - **Zero-Storage Visitor Footprint**: Zero tracking cookies and zero persistent browser identifiers.
 - **Regulatory Alignment**: Engineered to qualify under EU ePrivacy Directive Article 5(3) & GDPR Article 11(2) stateless audience measurement exemptions.
-- **Global Edge Execution**: Sub-5ms latency with Anycast routing across 300+ global edge nodes.
+- **Global Edge Execution**: Sub-5ms latency with Anycast routing across Tier-1 Global Anycast Edge Network.
 
 ---
 
